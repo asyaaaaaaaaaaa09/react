@@ -1,6 +1,7 @@
 import School from './components/School'
 import Todo from './components/Todo'
 import Todos from './components/Todos'
+import TaskButton from './components/TaskButton'
  
  
  
@@ -9,8 +10,7 @@ function App() {
  
   return (
     <>
-      <h1>Demo</h1>
-      <Todos />
+     <TaskButton title= "lernen"></TaskButton>
     </>
   )
 }
