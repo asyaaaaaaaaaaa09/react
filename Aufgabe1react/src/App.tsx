@@ -1,28 +1,21 @@
-
 import { useEffect, useState } from "react";
 import MatchList from "./Matchlist";
+import "./App.css";
 
 function App() {
-
   const [matches, setMatches] = useState<any[]>([]);
 
   useEffect(() => {
-
-    //  erstellen eine Anfrage an die API.
     const request = new XMLHttpRequest();
 
-    //  wählen GET und geben die API-Adresse an.
     request.open("GET", "https://api.openligadb.de/getmatchdata/wm2026/2026");
 
-    // Wenn die Antwort kommt, speichern  die Spiele.
     request.onload = function () {
       const data = JSON.parse(request.responseText);
       setMatches(data);
     };
 
-    //  starten die Anfrage.
     request.send();
-
   }, []);
 
   return (

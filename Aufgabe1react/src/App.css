@@ -1,0 +1,49 @@
+body {
+  background-color: aliceblue;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 30px;
+  color: navy;
+}
+
+
+h1 {
+  text-align: center;
+  color: blue;
+  font-size: 45px;
+  margin-bottom: 10px;
+}
+
+
+h1 + p {
+  text-align: center;
+  color: deeppink;
+  font-size: 20px;
+  margin-bottom: 35px;
+}
+
+
+h3 {
+  color: royalblue;
+  font-size: 23px;
+}
+
+
+p {
+  color: midnightblue;
+  font-size: 16px;
+}
+
+
+h3 {
+  background-color: lavender;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+
+hr {
+  border: none;
+  border-top: 2px solid hotpink;
+  margin: 25px 0;
+}
